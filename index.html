@@ -1,0 +1,543 @@
+<!doctype html><html lang="fa" dir="rtl"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>صرافی تبدیل: «اهرم حرفه‌ای» بدون ابزار حرفه‌ای | امیر حق‌شنو</title>
+<meta name="description" content="گزارش امیر حق‌شنو درباره کمبود شاخص‌های مدیریت ریسک در سرویس اهرم ۱۰۰ برابری صرافی تبدیل، با مقایسه بایننس، بای‌بیت و OKX و استناد به استانداردهای جهانی.">
+<style>
+@font-face{font-family:"Vazirmatn";src:url("fonts/Vazirmatn.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+:root{
+  --paper:#f7f4ee; --paper-2:#efeae0; --ink:#16140f; --ink-2:#3b372e; --muted:#6f6a5e;
+  --rule:#d8d1c2; --red:#b3261e; --red-soft:#f6e3e0; --amber:#c27c0e; --amber-soft:#fbefd9;
+  --green:#2f6b3a; --green-soft:#e3efe4; --dark:#121212;
+  --maxw:760px; --wide:1080px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Vazirmatn",Tahoma,sans-serif;font-size:18px;line-height:2;font-feature-settings:"ss01";}
+a{color:var(--red);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+.wide{max-width:var(--wide);margin:0 auto;padding:0 22px}
+
+/* masthead */
+.mast{border-bottom:3px double var(--ink);background:var(--paper)}
+.mast .wide{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:12px;font-size:13px;color:var(--muted);gap:12px;flex-wrap:wrap}
+.mast b{color:var(--ink);font-weight:800;letter-spacing:0}
+.tag{display:inline-block;background:var(--ink);color:var(--paper);padding:2px 10px;font-size:12px;font-weight:700}
+
+/* hero */
+.hero{padding:56px 0 30px}
+.kicker{color:var(--red);font-weight:800;font-size:15px;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.kicker:before{content:"";width:28px;height:3px;background:var(--red);display:inline-block}
+h1{font-size:clamp(34px,6vw,62px);line-height:1.35;font-weight:900;margin:0 0 14px;letter-spacing:-.5px}
+h1 .q{color:var(--red)}
+.deck{font-size:clamp(20px,2.6vw,26px);line-height:1.8;color:var(--ink-2);font-weight:500;margin:0 0 26px;max-width:860px}
+.byline{display:flex;gap:18px;flex-wrap:wrap;align-items:center;font-size:14px;color:var(--muted);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:12px 0}
+.byline strong{color:var(--ink);font-size:16px}
+.avatar{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid var(--paper);box-shadow:0 0 0 1.5px var(--ink)}
+.who{display:flex;flex-direction:column;line-height:1.5}
+.who span{font-size:13px;color:var(--muted)}
+.byline-tools{margin-inline-start:auto;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.pdf-btn{font:inherit;font-size:13px;font-weight:700;background:var(--ink);color:var(--paper);border:1.5px solid var(--ink);padding:4px 14px;border-radius:999px;text-decoration:none;cursor:pointer;line-height:1.8}
+.pdf-btn.ghost{background:transparent;color:var(--ink)}
+.pdf-btn:hover{background:var(--red);border-color:var(--red);color:#fff}
+.disclaimer{margin:18px 0 0;padding:14px 18px;border-inline-start:3px solid var(--muted);background:var(--paper-2);font-size:14.5px;line-height:1.9;color:var(--ink-2)}
+.shot.inbox{margin-top:14px;background:#fff;border:1px solid var(--rule)}
+.box.support{display:grid;grid-template-columns:1fr 230px;gap:22px;align-items:start}
+.support-text h3{margin-top:0}
+.shot.phone{background:#fff;border:1px solid var(--rule)}
+.shot.phone img{width:100%}
+
+/* dashboard figure */
+.dash{background:var(--dark);border-radius:18px;padding:26px 22px 18px;margin:34px 0 10px;color:#eee}
+.dash svg{width:100%;height:auto;display:block}
+.cap{font-size:14px;color:var(--muted);line-height:1.8;margin:10px 0 0}
+.dash + .cap{margin-bottom:24px}
+
+/* body */
+article p{margin:0 0 1.2em}
+.lede{font-size:1.12em;font-weight:500;color:var(--ink);border-inline-start:4px solid var(--red);padding-inline-start:18px}
+.lede .lead-in{color:var(--red);font-weight:800}
+h2{font-size:clamp(24px,3.4vw,32px);line-height:1.6;font-weight:900;margin:64px 0 18px;padding-top:18px;border-top:2px solid var(--ink)}
+h2 small{display:block;font-size:14px;color:var(--red);font-weight:800;margin-bottom:2px}
+h3{font-size:21px;font-weight:800;margin:34px 0 10px;line-height:1.7}
+ul,ol{padding-right:1.2em;margin:0 0 1.2em}
+li{margin-bottom:.5em}
+strong{font-weight:800}
+
+.pull{font-size:clamp(22px,3vw,28px);line-height:1.8;font-weight:800;border-right:6px solid var(--red);padding:6px 22px 6px 0;margin:36px 0;color:var(--ink)}
+.box{background:var(--paper-2);border:1px solid var(--rule);border-radius:12px;padding:22px 24px;margin:28px 0}
+.box h3{margin-top:0}
+.box.red{background:var(--red-soft);border-color:#e7c3bd}
+.box.amber{background:var(--amber-soft);border-color:#ecd3a3}
+.note{font-size:15px;color:var(--muted);line-height:1.9}
+
+/* concepts */
+.en{display:block;font-family:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;font-size:12px;color:var(--muted);direction:ltr;text-align:right;font-weight:500;letter-spacing:0;margin-top:2px}
+.en-inline{font-family:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;font-size:.82em;direction:ltr;unicode-bidi:isolate;background:#fff;border:1px solid var(--rule);border-radius:4px;padding:0 5px}
+.crit{display:inline-block;background:var(--red);color:#fff;font-size:11px;font-weight:800;padding:0 8px;border-radius:999px;margin-inline-end:6px;line-height:1.9;vertical-align:middle}
+.tbl.ind tr.key td{background:#fff8f6}
+.tbl.ind td:first-child{min-width:190px}
+.box.tech{background:#fff;border-color:var(--ink);border-width:1.5px}
+.box.tech ul{margin:6px 0 14px;padding-inline-start:20px}
+.box.tech li{margin-bottom:8px}
+.box.red-box{background:var(--red-soft);border-color:#e9c3bd}
+.timeline{margin:22px 0 8px;border-inline-start:3px solid var(--rule);padding-inline-start:0}
+.t-row{display:grid;grid-template-columns:150px 1fr;gap:14px;padding:10px 18px;position:relative;font-size:16px;line-height:1.9}
+.t-row::before{content:"";position:absolute;inset-inline-start:-8px;top:18px;width:13px;height:13px;border-radius:50%;background:var(--paper);border:3px solid var(--ink-2)}
+.t-row.bad::before{border-color:var(--amber)}
+.t-row.worst::before{border-color:var(--red);background:var(--red)}
+.t-row.worst{background:var(--red-soft);border-radius:8px}
+.t-time{font-weight:800;color:var(--ink);font-size:14.5px}
+.t-ev{color:var(--ink-2)}
+.shot.history{margin:22px 0 18px;border:2px solid var(--red)}
+.shots.pair{margin:0 auto 10px;max-width:720px}
+.shot.dark img{background:#1b1b1b}
+.tbl.liq{max-width:620px}
+.tbl.liq table{min-width:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:24px 0}
+.card{background:#fff;border:1px solid var(--rule);border-radius:12px;padding:18px}
+.card .n{font-size:13px;color:var(--red);font-weight:800}
+.card h4{margin:4px 0 6px;font-size:18px;font-weight:800}
+.card p{font-size:15.5px;line-height:1.9;margin:0;color:var(--ink-2)}
+
+/* screenshots */
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:26px 0}
+figure{margin:0}
+.shot{background:#fff;border:1px solid var(--rule);border-radius:12px;overflow:hidden}
+.shot img{width:100%;height:auto;background:#000}
+.shot figcaption{padding:12px 14px;font-size:14.5px;line-height:1.85;color:var(--ink-2)}
+.shot figcaption b{color:var(--ink)}
+.shot.full{grid-column:1/-1}
+.shot.tabdeal{border:2px solid var(--red)}
+.chip{display:inline-block;font-size:12px;font-weight:800;padding:1px 8px;border-radius:99px;margin-left:6px;vertical-align:middle}
+.chip.ok{background:var(--green-soft);color:var(--green)}
+.chip.no{background:var(--red-soft);color:var(--red)}
+
+/* table */
+.tbl{overflow-x:auto;margin:24px 0;border:1px solid var(--rule);border-radius:12px;background:#fff}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.7;min-width:620px}
+th,td{padding:11px 12px;border-bottom:1px solid var(--rule);text-align:right;vertical-align:top}
+thead th{background:var(--ink);color:var(--paper);font-weight:800}
+thead th.t{background:var(--red)}
+tbody tr:last-child td{border-bottom:0}
+td.y{color:var(--green);font-weight:700}
+td.n{color:var(--red);font-weight:800;background:#fdf3f1}
+td.p{color:var(--amber);font-weight:700}
+td:first-child{font-weight:700}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:26px 0}
+.stat{background:var(--ink);color:var(--paper);border-radius:12px;padding:20px}
+.stat .big{font-size:40px;font-weight:900;line-height:1.3;color:#ffb4a8}
+.stat p{margin:6px 0 0;font-size:14.5px;line-height:1.85;color:#ddd6c8}
+.stat a{color:#ffd2ca}
+
+/* regulators */
+.regs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:24px 0}
+.reg{background:#fff;border:1px solid var(--rule);border-radius:12px;padding:18px}
+.reg .who{font-weight:900;font-size:17px}
+.reg .who span{font-weight:500;color:var(--muted);font-size:13px;margin-right:6px}
+.reg p{font-size:15.5px;line-height:1.9;margin:8px 0 0;color:var(--ink-2)}
+
+/* demands */
+.demands{counter-reset:d;list-style:none;padding:0}
+.demands li{counter-increment:d;position:relative;padding:16px 64px 16px 18px;background:#fff;border:1px solid var(--rule);border-radius:12px;margin-bottom:12px;line-height:1.9}
+.demands li:before{content:counter(d,persian);position:absolute;right:16px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-weight:900}
+.demands li.first{border:2px solid var(--red);background:var(--red-soft)}
+.demands li.first:before{background:var(--red)}
+
+/* sources */
+.sources{font-size:14px;line-height:1.9;color:var(--ink-2)}
+.sources li{margin-bottom:6px;word-break:break-word}
+footer{margin-top:70px;border-top:3px double var(--ink);padding:26px 0 50px;font-size:14px;color:var(--muted)}
+footer strong{color:var(--ink)}
+
+@media (max-width:760px){
+  body{font-size:17px}
+  .cards,.stats,.regs,.shots{grid-template-columns:1fr}
+  .t-row{grid-template-columns:1fr;gap:2px}
+  .hero{padding-top:36px}
+  .box.support{grid-template-columns:1fr}
+  .shot.phone{max-width:280px;margin:0 auto}
+  .byline-tools{margin-inline-start:0;width:100%}
+}
+@page{size:A4;margin:14mm 12mm}
+@media print{
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{background:#fff;font-size:11.5pt;line-height:1.85}
+  .pdf-btn,.byline-tools{display:none}
+  h2,h3{break-after:avoid;page-break-after:avoid;break-inside:avoid}
+  h2::after,h3::after{content:"";display:block;height:140px;margin-bottom:-140px}
+  .shots{display:block}
+  .shots .shot{margin-bottom:14px}
+  .shots .shot:not(.full){display:inline-block;width:49%;vertical-align:top}
+  .wide,.wrap{max-width:none;padding:0}
+  .shots{grid-template-columns:1fr 1fr}
+  .box.support{grid-template-columns:1fr 200px}
+  .hero{padding-top:10px}
+  .dash{break-inside:avoid}
+  figure,.box,.card,.reg,.stat,.demands li{break-inside:avoid}
+  a{color:var(--ink)}
+  h2{break-after:avoid}
+}
+</style>
+</head>
+<body>
+
+<header class="mast">
+  <div class="wide">
+    <div><span class="tag">گزارش ویژه</span>&nbsp; <b>بازار رمزارز</b> · حمایت از مصرف‌کننده</div>
+    <div>آذر ۱۴۰۵</div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wide">
+    <div class="kicker">صرافی تبدیل</div>
+    <h1>«اهرم حرفه‌ای» بدون ابزار حرفه‌ای<br><span class="q">یا قمار با اهرم ۱۰۰ ایکس؟</span></h1><p class="deck">پرریسک‌ترین محصول یکی از بزرگ‌ترین صرافی‌های ایران، شاخص‌هایی را که صرافی‌های معتبر دنیا و حتی برخی سکوهای داخلی نمایش می‌دهند، به کاربر نشان نمی‌دهد. نتیجه، معامله‌ای است که بیشتر به شانس وابسته است تا به تحلیل.&nbsp; این گزارش سعی دارد با زبان ساده&nbsp; اما معتبر،این نقصان را بررسی کند.&nbsp;&nbsp;</p><div class="byline"><img class="avatar" src="img/author.jpg" alt="امیر حق‌شنو" width="52" height="52"><div class="who"><strong>امیر حق‌شنو</strong><span>پژوهشگر و فعال رسانه</span></div>
+      <div class="byline-tools">
+        <span>آذر ۱۴۰۵</span>
+        <a class="pdf-btn" href="tabdeal-report.pdf" download="">دریافت PDF</a>
+        <button class="pdf-btn ghost" type="button" onclick="window.print()">چاپ</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<article>
+<div class="wrap">
+
+  <p class="lede"><span class="lead-in">فرض کنید خودروی صفری را تحویل گرفته‌اید.</span>&nbsp; سوار می‌شوید و می‌بینید در داشبورد کیلومتر شمار و سرعت سنج هست ، اما خبری از عقربه و عددی برای باک بنزین نیست. چراغ هشدار سوخت هم نیست. فقط وقتی خودرو وسط اتوبان خاموش شد، می‌فهمید باکتان خالی بوده است.</p>
+
+  <div class="dash" role="img" aria-label="داشبورد خودرو با سرعت‌سنج و جای خالی عقربه بنزین">
+    <svg viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg" font-family="Vazirmatn, Tahoma, sans-serif">
+      <!-- speedometer -->
+      <g transform="translate(230,165)">
+        <path d="M-130,0 A130,130 0 0 1 130,0" fill="none" stroke="#333" stroke-width="18" stroke-linecap="round"></path>
+        <path d="M-130,0 A130,130 0 0 1 92,-92" fill="none" stroke="#e8e2d6" stroke-width="18" stroke-linecap="round"></path>
+        <path d="M92,-92 A130,130 0 0 1 130,0" fill="none" stroke="#e0533f" stroke-width="18" stroke-linecap="round"></path>
+        <line x1="0" y1="0" x2="80" y2="-88" stroke="#ffb4a8" stroke-width="6" stroke-linecap="round"></line>
+        <circle r="12" fill="#e8e2d6"></circle>
+        <text x="0" y="52" text-anchor="middle" fill="#e8e2d6" font-size="22" font-weight="800">قیمت لیکویید</text>
+        <text x="0" y="82" text-anchor="middle" fill="#9a958a" font-size="15">نمایش داده می‌شود</text>
+      </g>
+      <!-- fuel gauge missing -->
+      <g transform="translate(540,165)">
+        <path d="M-90,0 A90,90 0 0 1 90,0" fill="none" stroke="#3a3a3a" stroke-width="14" stroke-dasharray="8 10" stroke-linecap="round"></path>
+        <text x="0" y="-18" text-anchor="middle" fill="#ffb4a8" font-size="64" font-weight="900">؟</text>
+        <text x="-96" y="26" text-anchor="middle" fill="#777" font-size="16" font-weight="700">E</text>
+        <text x="96" y="26" text-anchor="middle" fill="#777" font-size="16" font-weight="700">F</text>
+        <text x="0" y="52" text-anchor="middle" fill="#e8e2d6" font-size="22" font-weight="800">سطح ریسک حساب</text>
+        <text x="0" y="82" text-anchor="middle" fill="#ffb4a8" font-size="15">نمایش داده نمی‌شود</text>
+      </g>
+      <text x="360" y="285" text-anchor="middle" fill="#6f6a5e" font-size="13">پنل «اهرم حرفه‌ای» تبدیل، اگر داشبورد خودرو بود</text>
+    </svg>
+  </div>
+  <p class="cap">سرعت‌سنج هست، عقربه بنزین نیست. معامله‌گر می‌داند پوزیشن در چه قیمتی بسته می‌شود، اما نمی‌داند حسابش چقدر «سوخت» دارد.</p>
+
+  <p>این وضعیت امروز کاربران سرویس «اهرم حرفه‌ای» صرافی تبدیل است. سرویسی که کاربر را تا <strong>۱۰۰ برابر</strong> سرمایه‌اش وارد معامله می‌کند (<a href="https://tabdeal.org/special-margin">تبدیل</a>)، اما از شاخص‌هایی که در صرافی‌های معتبر دنیا، «<b>عقربه ی بنزینِ</b>» معامله‌گر به حساب می‌آیند، خبری نیست.</p>
+
+  <h2><small>اگر&nbsp; محصول خودرو بود</small>فرآیندِ شکایت چگونه بود؟</h2>
+
+  <p>اگر خودروسازی چنین خودرویی تحویل بدهد، مسیر شکایت در ایران روشن است. «قانون حمایت از حقوق مصرف‌کنندگان خودرو» از سال ۱۳۸۶ وجود دارد. طبق آیین‌نامه آن، شکایت ابتدا در سازمان صنعت، معدن و تجارت استان و با نظارت سازمان حمایت مصرف‌کنندگان و تولیدکنندگان بررسی می‌شود. اگر رضایت مصرف‌کننده تأمین نشود، او می‌تواند به هیئت حل اختلاف مراجعه کند که موظف است ظرف بیست روز رأی بدهد (<a href="https://davoudabadi.ir/page/99025684">آیین‌نامه اجرایی</a>). اعتراض به رأی هیئت هم در دادگاه عمومی رسیدگی می‌شود (<a href="https://ara.jri.ac.ir/Judge/Text/35016">رأی دیوان عالی کشور</a>).</p>
+
+  <p>برای «داشبورد» صرافی‌های رمزارز در ایران، هنوز استاندارد اجباری مشخص و مرجع تخصصی رسیدگی، چیزی شبیه هیئت حل اختلاف خودرو، تعریف نشده است. اما این به معنای نبود معیار نیست. قانون تجارت الکترونیکی ایران ارائه «اطلاعات مؤثر در تصمیم‌گیری» را الزامی می‌داند، و نهادهای ناظر هنگ‌کنگ، دبی، ژاپن و اروپا نمایش این اطلاعات را صریحاً خواسته‌اند (در ادامه گزارش آمده است).</p>
+
+  <p>معیار دیگر، عرف خود این صنعت است. وقتی همه صرافی‌های معتبر دنیا، و حتی سکوهای داخلی، شاخص <b>سلامت حساب</b> را نمایش می‌دهند، این شاخص دیگر یک امکان اضافه نیست. جزء حداقل‌های محصول است. درست مثل عقربه بنزین: همه خودروها آن را دارند و هیچ خریداری خودروی بدون آن را «کامل» نمی‌داند. <strong>نبودِ قاعده‌ای دقیق در ایران اجازه داده که یک محصول پرریسک با اسم «حرفه‌ای» و بدون این حداقل‌ها عرضه شود.</strong></p>
+
+  <div class="box amber">
+    <h3>مسیرهای انتقاد&nbsp; یا شکایت فعلی برای کاربران</h3>
+    <ul>
+      <li><strong>اول، خود صرافی:</strong> شکایت کتبی از طریق تیکت پشتیبانی، و نگهداری پاسخ.</li>
+      <li><strong>سامانه اینماد:</strong> برای کسب‌وکارهای اینترنتی دارای نماد اعتماد. ثبت شکایت در این سامانه بر مبنای اطلاعات تراکنش پرداخت انجام می‌شود (<a href="https://www.ecommerce.gov.ir/fa/news/609/show">مرکز توسعه تجارت الکترونیکی</a>).</li>
+      <li><strong>سامانه ۱۲۴ وزارت صمت:</strong> برای تخلفات صنفی و حمایت از مصرف‌کننده (<a href="https://alaedingroup.ir/learning/how-to/complaint-online-store-instagram-scam/">راهنمای مسیرهای شکایت</a>).</li>
+      <li><strong>مرجع قضایی:</strong> طرح دعوای مطالبه خسارت با استناد به ماده ۳۳ قانون تجارت الکترونیکی، که در ادامه توضیح داده شده است.</li>
+    </ul>
+    <p class="note" style="margin:0">پیش از اقدام حقوقی، حتماً با وکیل مشورت کنید. این گزارش مشاوره حقوقی نیست.</p>
+  </div>
+
+  <h2><small>به زبان ساده</small>داشبورد معامله اهرمی چه عقربه‌هایی دارد؟</h2>
+
+  <p>در پنل معاملات اهرمی صرافی‌های معتبر، معمولاً شش یا هفت شاخص کنار هم دیده می‌شوند. همه مهم‌اند، اما در حالت مارجین کراس، که اهرم حرفه‌ای تبدیل بر آن بنا شده، <strong>سه شاخص حیاتی‌اند</strong>. با این سه عدد کاربر می‌فهمد حسابش چقدر تا لیکویید فاصله دارد و هر پوزیشن چه سهمی از این فاصله را مصرف می‌کند.</p>
+
+  <div class="tbl ind">
+    <table>
+      <thead><tr><th>شاخص</th><th>مفهوم به زبان ساده</th><th>معادل در خودرو</th><th class="t">در پنل تبدیل</th></tr></thead>
+      <tbody>
+        <tr class="key"><td><span class="crit">حیاتی</span><b>نسبت مارجین / سطح ریسک حساب</b><span class="en">Account Margin Ratio / Risk Level</span></td><td>شاخص سلامت کل حساب و میزان نزدیک شدن آن به آستانه لیکویید</td><td>عقربه بنزین</td><td class="n">ندارد</td></tr>
+        <tr class="key"><td><span class="crit">حیاتی</span><b>مارجین نگهداری</b><span class="en">Maintenance Margin</span></td><td>حداقل وثیقه لازم برای باز ماندن پوزیشن یا حساب. اگر موجودی به زیر آن برسد، لیکویید آغاز می‌شود</td><td>خط قرمز باک (ذخیره)</td><td class="n">ندارد</td></tr>
+        <tr class="key"><td><span class="crit">حیاتی</span><b>مارجین درگیر پوزیشن</b><span class="en">Position Margin / Margin Used</span></td><td>مقدار وثیقه‌ای که هر پوزیشن از حساب مشترک مصرف کرده است</td><td>مصرف سوخت هر مسیر</td><td class="n">ندارد</td></tr>
+        <tr><td><b>مارجین اولیه</b><span class="en">Initial Margin</span></td><td>وثیقه اولیه لازم برای باز کردن پوزیشن</td><td>سوخت لازم برای راه افتادن</td><td class="n">ندارد</td></tr>
+        <tr><td><b>قیمت لیکویید تخمینی</b><span class="en">Estimated Liquidation Price</span></td><td>قیمتی که اگر بازار به آن برسد، پوزیشن به‌اجبار بسته می‌شود</td><td>سرعت‌سنج و خط قرمز دور موتور</td><td class="y">دارد</td></tr>
+        <tr><td><b>قیمت سربه‌سر و سود و زیان خالص</b><span class="en">Breakeven Price / Net PnL</span></td><td>قیمتی که با احتساب کارمزد، معامله نه سود دارد و نه ضرر</td><td>کیلومترشمار واقعی</td><td class="n">ندارد</td></tr>
+        <tr><td><b>نشانگر کاهش خودکار اهرم</b><span class="en">ADL Indicator</span></td><td>احتمال اینکه پوزیشن سودده در شرایط بحرانی بازار به‌اجبار کوچک شود</td><td>چراغ هشدار داشبورد</td><td class="n">ندارد</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="box tech">
+    <h3>یک نکته فنی: عدد ۱۰۰ درصد معیار همگانی نیست</h3>
+    <p>صرافی‌ها شاخص سلامت حساب را با فرمول‌های متفاوتی تعریف می‌کنند و جهت حرکت عدد هم یکسان نیست:</p>
+    <ul>
+      <li><b>بایننس، فیوچرز استاندارد:</b> نسبت مارجین برابر است با مارجین نگهداری تقسیم بر موجودی مارجین (<span class="en-inline">Maintenance Margin ÷ Margin Balance</span>). این عدد با افزایش خطر <b>بالا می‌رود</b> و در ۱۰۰ درصد لیکویید رخ می‌دهد (<a href="https://www.binance.com/en/support/faq/detail/25edcd7fe0e544839d0847b8cbb2e400">بایننس</a>).</li>
+      <li><b>بایننس، حساب Portfolio Margin:</b> شاخص <span class="en-inline">uniMMR</span> برابر است با ارزش خالص حساب تقسیم بر مارجین نگهداری (<span class="en-inline">Equity ÷ Maintenance Margin</span>). این عدد با افزایش خطر <b>پایین می‌آید</b> و لیکویید در ۱۰۵ درصد آغاز می‌شود (<a href="https://www.binance.com/en/support/faq/detail/4868b2f1aa6c4d08af973328462bb0bd">بایننس</a>).</li>
+      <li><b>OKX:</b> نسبت مارجین نگهداری برابر است با ارزش خالص حساب تقسیم بر مجموع مارجین نگهداری و کارمزد لیکویید. هرچه بالاتر باشد امن‌تر است و لیکویید در ۱۰۰ درصد یا کمتر رخ می‌دهد (<a href="https://www.okx.com/en-us/help/forced-liquidation-faq">OKX</a>).</li>
+    </ul>
+    <p style="margin:0">پس مطالبه این نیست که تبدیل حتماً فرمول یکی از این صرافی‌ها را کپی کند. مطالبه این است که <b>یک شاخص سلامت حساب نمایش داده شود، فرمولش منتشر شود و آستانه لیکویید آن به‌روشنی اعلام شود</b>.</p>
+  </div>
+
+  <h2><small>شواهد</small>پنل‌ها را کنار هم بگذارید</h2>
+
+  <p>تصاویر زیر از پنل معاملات فیوچرز سه صرافی بزرگ جهانی و پنل «اهرم حرفه‌ای» تبدیل گرفته شده است.</p>
+
+</div>
+
+<div class="wide">
+  <div class="shots">
+    <figure class="shot tabdeal full">
+      <img src="img/tabdeal.jpg" alt="پنل اهرم حرفه‌ای صرافی تبدیل، پوزیشن شورت ۴۸ برابر INJ/USDT">
+      <figcaption><b>تبدیل، اهرم حرفه‌ای</b> (۱۴۰۵/۰۹/۰۱)، پوزیشن شورت ۴۸ برابر روی INJ.
+        ستون‌های پنل: مقدار، ارزش کل، <b>سود و زیان ناخالص</b> (منفی ۲.۱۹۵ دلار، منفی ۲۴.۴۲ درصد)، قیمت لیکویید (۵.۹۸۴)، قیمت لحظه‌ای، قیمت جهانی، حد سود/ضرر و قیمت ورود.
+        <br><span class="chip ok">دارد</span>قیمت لیکویید
+        <span class="chip no">ندارد</span>نسبت مارجین
+        <span class="chip no">ندارد</span>مارجین درگیر
+        <span class="chip no">ندارد</span>مارجین نگهداری
+        <span class="chip no">ندارد</span>قیمت سربه‌سر
+        <span class="chip no">ندارد</span>نشانگر ADL</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="img/binance.jpg" alt="پنل پوزیشن فیوچرز بایننس">
+      <figcaption><b>بایننس:</b> پوزیشن کراس ۲۰ برابر. <b>Risk</b> (نسبت مارجین، ۱.۱۵٪)، <b>Margin</b>، قیمت لیکویید، قیمت مارک، ROE و نشانگر ADL (چراغ‌های کنار اهرم).</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="img/bybit.jpg" alt="پنل پوزیشن فیوچرز بای‌بیت">
+      <figcaption><b>بای‌بیت:</b> قیمت لیکویید تخمینی (حتی پیش از ثبت سفارش)، <b>Breakeven Price</b>، <b>ADL Ranking</b>، <b>Margin</b>، <b>Maintenance Margin</b>، و پیش‌نمایش قیمت لیکویید پس از افزودن مارجین.</figcaption>
+    </figure>
+    <figure class="shot full">
+      <img src="img/okx.jpg" alt="پنل فیوچرز OKX با اطلاعات ریسک حساب کراس">
+      <figcaption><b>OKX:</b> نوار جداگانه «اطلاعات ریسک حساب کراس» با مارجین مؤثر، ارزش پوزیشن، مارجین درگیر، <b>مارجین نگهداری</b>، اهرم واقعی و <b>نسبت مارجین</b>. در هر ردیف پوزیشن هم قیمت سربه‌سر، قیمت لیکویید تخمینی، نسبت مارجین، مارجین و نشانگر ADL نمایش داده می‌شود.</figcaption>
+    </figure>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <div class="tbl">
+    <table>
+      <thead><tr><th>شاخص</th><th>بایننس</th><th>بای‌بیت</th><th>OKX</th><th class="t">تبدیل</th></tr></thead>
+      <tbody>
+        <tr><td>قیمت لیکویید<span class="en">Liquidation Price</span></td><td class="y">دارد</td><td class="y">دارد</td><td class="y">دارد</td><td class="y">دارد</td></tr>
+        <tr><td>نسبت مارجین / سطح ریسک<span class="en">Margin Ratio</span></td><td class="y">دارد</td><td class="p">قابل محاسبه از مارجین و مارجین نگهداری</td><td class="y">دارد</td><td class="n">ندارد</td></tr>
+        <tr><td>مارجین درگیر<span class="en">Position Margin</span></td><td class="y">دارد</td><td class="y">دارد</td><td class="y">دارد</td><td class="n">ندارد</td></tr>
+        <tr><td>مارجین نگهداری<span class="en">Maintenance Margin</span></td><td>—</td><td class="y">دارد</td><td class="y">دارد</td><td class="n">ندارد</td></tr>
+        <tr><td>قیمت سربه‌سر<span class="en">Breakeven Price</span></td><td>—</td><td class="y">دارد</td><td class="y">دارد</td><td class="n">ندارد</td></tr>
+        <tr><td>نشانگر ADL<span class="en">ADL</span></td><td class="y">دارد</td><td class="y">دارد</td><td class="y">دارد</td><td class="n">ندارد</td></tr>
+        <tr><td>ریسک کل حساب کراس<span class="en">Cross Account Risk</span></td><td class="y">دارد</td><td>—</td><td class="y">دارد</td><td class="n">ندارد</td></tr>
+        <tr><td>نوع سود و زیان<span class="en">PnL Type</span></td><td class="y">ROE</td><td class="y">محقق و محقق‌نشده</td><td class="y">دارد</td><td class="n">ناخالص، بدون کارمزد</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">«—» یعنی شاخص در تصویر ارائه‌شده دیده نمی‌شود، نه لزوماً اینکه صرافی آن را ندارد.</p>
+
+  <div class="box">
+    <h3>در ایران هم شدنی است</h3>
+    <p>این کمبود را نمی‌توان به «شرایط بازار ایران» نسبت داد. برای نمونه، ورسلند، که یک صرافی ایرانی است، در پنل معاملات اهرمی خود ستون «درصد ریسک» را کنار مارجین، کارمزد، قیمت لیکویید و قیمت سربه‌سر نمایش می‌دهد. در قوانین منتشرشده‌اش هم آستانه آغاز لیکویید را به‌صراحت اعلام کرده است (<a href="https://versland.io/terms/">قوانین و مقررات</a>).</p>
+    <figure class="shot inbox">
+      <img src="img/versland.jpg" alt="پنل معاملات اهرمی یک صرافی ایرانی با ستون درصد ریسک" loading="lazy">
+      <figcaption>پوزیشن لانگ ۵۰ برابر روی ZEC. در ردیف پوزیشن دیده می‌شود: مارجین (۳.۷۳)، کارمزد (۰.۰۹۳۳)، قیمت لیکویید (۷۹۳.۲۶)، <b>درصد ریسک (۳۳.۹۴۸)</b> و <b>قیمت سربه‌سر (۸۰۴.۳۴)</b>.</figcaption>
+    </figure>
+  </div>
+  <div class="disclaimer">
+    <strong>توضیح:</strong> نام بردن از هر صرافی در این گزارش، چه داخلی و چه خارجی، فقط برای مقایسه نحوه نمایش شاخص‌های ریسک است. هیچ‌کدام از این صرافی‌ها مورد تأیید نویسنده نیستند و این گزارش توصیه‌ای برای استفاده از هیچ پلتفرمی نیست. نویسنده با هیچ‌یک از این صرافی‌ها همکاری تجاری ندارد.
+  </div>
+
+  <h2><small>عدد پنهان · تجربه شخصی نویسنده</small>&nbsp;پوزیشنی که با ۱.۷۵ درصد حرکت از دست رفت</h2>
+
+  <p>این بخش را از تجربه خودم می‌نویسم. من هم کاربر سرویس اهرم حرفه‌ای تبدیل هستم و تصاویر زیر از تاریخچه حساب خودم است.</p>
+
+  <div class="timeline">
+    <div class="t-row"><span class="t-time">۲۹ آبان، ۱۹:۳۵</span><span class="t-ev">پوزیشن لانگ <b>LINK</b> با اهرم ۲۱ باز شد. ارزش پوزیشن حدود ۵۲۳ دلار و مارجین آن حدود ۲۴.۹ دلار بود.</span></div>
+    <div class="t-row"><span class="t-time">۲۹ آبان، ۱۹:۴۳</span><span class="t-ev">پوزیشن لانگ <b>ZEC</b> با اهرم ۳۲ باز شد. ارزش پوزیشن حدود ۳۵۸ دلار و مارجین آن حدود ۱۱.۲ دلار بود.</span></div>
+    <div class="t-row bad"><span class="t-time">۲۹ آبان، ۲۰:۲۷</span><span class="t-ev">ZEC را دستی با ضرر ۱۶.۰۷ دلار بستم. پنل این ضرر را <b>منفی ۱۴۳.۶۴ درصد</b> نشان داد. هیچ هشداری ندیدم که بگوید این ضرر از پشتوانه LINK کم می‌شود.</span></div>
+    <div class="t-row worst"><span class="t-time">۳۰ آبان، ۰۷:۰۳</span><span class="t-ev">LINK با ضرر <b>منفی ۳۶.۶۹ درصد</b> لیکویید شد. قیمت فقط <b>۱.۷۵ درصد</b> از نقطه ورود پایین آمده بود.</span></div>
+  </div>
+</div>
+
+<div class="wide">
+  <figure class="shot full history">
+    <img src="img/tabdeal-history.jpg" alt="تاریخچه اهرم حرفه‌ای تبدیل در حساب نویسنده" loading="lazy">
+    <figcaption><b>تاریخچه اهرم حرفه‌ای در حساب نویسنده</b> (ثبت تصویر: ۱۴۰۵/۰۸/۳۰، ساعت ۰۷:۲۳). دو ردیف داخل کادر قرمز، همان دو پوزیشن این روایت هستند. در همین صفحه، پوزیشن‌های دیگر در سطح‌های ضرر کاملاً متفاوتی لیکویید شده‌اند.</figcaption>
+  </figure>
+  <div class="shots pair">
+    <figure class="shot dark"><img src="img/tabdeal-zec.jpg" alt="جزئیات پوزیشن ZEC: ضرر منفی ۱۴۳.۶۴ درصد، بستن دستی" loading="lazy"><figcaption><b>ZEC، لانگ ۳۲ برابر:</b> ورود ۷۸۸.۶۵، خروج ۷۵۳.۲۵، بستن دستی. ضرر ۱۶.۰۷ دلار، یعنی منفی ۱۴۳.۶۴ درصد مارجین خود پوزیشن. کارمزد ۰.۷ دلار.</figcaption></figure>
+    <figure class="shot dark"><img src="img/tabdeal-link.jpg" alt="جزئیات پوزیشن LINK: لیکویید در منفی ۳۶.۶۹ درصد" loading="lazy"><figcaption><b>LINK، لانگ ۲۱ برابر:</b> ورود ۸.۲۹۹، خروج ۸.۱۵۴، <b>لیکویید شدن</b>. ضرر ۹.۱۳ دلار، یعنی منفی ۳۶.۶۹ درصد. کارمزد ۰.۵۲ دلار.</figcaption></figure>
+  </div>
+</div>
+
+<div class="wrap">
+  <h3>این اعداد چه می‌گویند؟</h3>
+
+  <p><strong>اول، منفی ۱۴۳ درصد یعنی پول یک پوزیشن خرج پوزیشن دیگر شده است.</strong> اگر پوزیشن‌ها مستقل بودند، ضرر یک پوزیشن نمی‌توانست از ۱۰۰ درصد مارجین خودش بیشتر شود. ZEC حدود ۴.۹ دلار بیش از مارجین خودش ضرر داده است. این پول از موجودی مشترک حساب آمده، یعنی همان پشتوانه‌ای که LINK را سرپا نگه می‌داشت. پنل فقط عدد منفی ۱۴۳ درصد را نشان داد، بدون هیچ اشاره‌ای به اینکه سلامت کل حساب چقدر پایین آمده است.</p>
+
+  <p><strong>دوم، LINK خیلی زودتر از انتظار لیکویید شد.</strong> با اهرم ۲۱، معامله‌گر انتظار دارد پوزیشن حدود ۴ درصد حرکت مخالف را تحمل کند: یک تقسیم بر ۲۱ منهای ۰.۵ درصد مارجین نگهداری. اما LINK با ۱.۷۵ درصد حرکت بسته شد. اگر «نسبت مارجین حساب» نمایش داده می‌شد، بعد از بستن ZEC می‌دیدم که حساب به لبه لیکویید نزدیک شده است. آن وقت می‌توانستم مارجین اضافه کنم یا حجم LINK را کم کنم.</p>
+
+  <p><strong>سوم، آستانه لیکویید ثابت نیست و کاربر آن را نمی‌بیند.</strong> در همان دو روز، پوزیشن‌های حساب من در سطح‌های ضرر بسیار متفاوتی لیکویید شده‌اند:</p>
+
+  <div class="tbl liq">
+    <table>
+      <thead><tr><th>پوزیشن</th><th>اهرم</th><th>ضرر در لحظه لیکویید</th></tr></thead>
+      <tbody>
+        <tr><td>LINK/USDT لانگ</td><td>21X</td><td class="n">منفی ۳۶.۶۹ درصد</td></tr>
+        <tr><td>XRP/USDT لانگ</td><td>60X</td><td class="n">منفی ۶۶.۸۴ درصد</td></tr>
+        <tr><td>ETHFI/USDT لانگ</td><td>52X</td><td class="n">منفی ۶۸.۵۸ درصد</td></tr>
+        <tr><td>INJ/USDT شورت<span class="en" style="font-family:inherit">پوزیشن باز در تصویر بالا، محاسبه تقریبی</span></td><td>48X</td><td class="n">حدود منفی ۷۰ درصد</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>یعنی کاربر نمی‌داند پوزیشنش روی منفی ۳۶ درصد لیکویید می‌شود یا منفی ۷۰ درصد. در مارجین کراس، این آستانه به موجودی کیف پول و پوزیشن‌های دیگر بستگی دارد. دقیقاً به همین دلیل است که صرافی‌های معتبر آن را در قالب یک عدد زنده، یعنی نسبت مارجین حساب، به کاربر نشان می‌دهند.</p>
+
+  <p>در نمونه INJ هم، که در تصویر پنل بالا دیده می‌شود، پوزیشن ۴۸ برابر با ارزش ۴۳۱.۶۶ دلار حدود ۹ دلار مارجین داشت. ضرر نمایش‌داده‌شده منفی ۲۴.۴۲ درصد بود، اما با یک حرکت حدود ۰.۹۶ درصدی دیگر، پوزیشن در حدود منفی ۷۰ درصد لیکویید می‌شد.</p>
+
+  <p class="note">محاسبه‌ها بر اساس اعداد قابل مشاهده در تصاویر است. مارجین هر پوزیشن از «ارزش پوزیشن تقسیم بر اهرم» به دست آمده و با درصد سود و زیانی که خود پنل نشان می‌دهد مطابقت دارد. موجودی کل حساب در لحظه لیکویید در این تصاویر دیده نمی‌شود. ضرر ZEC نتیجه حرکت بازار بود. ادعای این گزارش این است که کاربر ابزار لازم برای دیدن اثر این ضرر بر کل حساب را نداشت، نه اینکه صرافی ضرر را ایجاد کرده باشد.</p>
+
+  <div class="box red-box">
+    <p style="margin:0"><strong>خسارت مستقیم این دو معامله:</strong> حدود ۲۶.۴ دلار، شامل ۱۶.۰۷ دلار ضرر ZEC، ۹.۱۳ دلار ضرر LINK و ۱.۲۲ دلار کارمزد. این یک نمونه مستند است. کاربران دیگری که در همین سرویس و با همین کمبود اطلاعات لیکویید شده‌اند، احتمالاً تجربه‌های مشابهی دارند.</p>
+  </div>
+
+  <h2><small>تحلیل</small>سه ایراد اصلی</h2>
+
+  <h3>۱. محصول کراس، بدون ابزار سنجش ریسک کراس</h3>
+  <p>تبدیل خودش اعلام کرده که اهرم حرفه‌ای به‌صورت کراس است و هشدار داده که ضرر یک پوزیشن می‌تواند کل حساب، حتی پوزیشن‌های سودده، را لیکویید کند (<a href="https://tabdeal.org/special-margin">تبدیل</a>). در حالت کراس، قیمت لیکویید هر پوزیشن ثابت نیست و با سود و زیان پوزیشن‌های دیگر جابه‌جا می‌شود. به همین دلیل صرافی‌های جهانی یک شاخص کلی برای ریسک حساب نمایش می‌دهند. تبدیل محصول کراس عرضه می‌کند، اما ابزار سنجش ریسک کراس را نمی‌دهد.</p>
+
+  <h3>۲. تبدیل این شاخص را دارد، اما نه در محصول پرریسکش</h3>
+  <p>در قوانین «اهرم کلاسیک» تبدیل (تا ۱۰ برابر) آمده است: «سطح ریسک هر معامله پس از ایجاد پوزیشن معامله اهرم کلاسیک به کاربر نمایش داده می‌شود» و این سطح بین ۰ تا ۱۰۰ درصد است (<a href="https://tabdeal.org/margin/termsconditions">قوانین اهرم کلاسیک تبدیل</a>). یعنی توان فنی و درک لازم وجود دارد، اما این ابزار از پرریسک‌ترین محصول، با اهرم تا ۱۰۰ برابر، حذف شده است.</p>
+
+  <h3>۳. سود و زیان ناخالص، تصویر را بهتر از واقع نشان می‌دهد</h3>
+  <p>تبدیل اعلام کرده که سود و زیان نمایش‌داده‌شده در کارت پوزیشن، تاریخچه و صفحه تنظیم حد سود و ضرر «ناخالص» است و کارمزدها در آن لحاظ نمی‌شود (<a href="https://tabdeal.org/special-margin">تبدیل</a>). در اهرم بالا کارمزد نسبت به مارجین بزرگ است، و بدون قیمت سربه‌سر، کاربر هزینه واقعی معامله را نمی‌بیند.</p>
+
+  <h2><small>پیامد</small>از ترید تا قمار</h2>
+
+  <p>مدیریت ریسک در معاملات اهرمی بر سه تصمیم استوار است: اندازه پوزیشن، محل حد ضرر، و میزان اهرم. هر سه به این بستگی دارد که معامله‌گر بداند چقدر تا لیکویید فاصله دارد و چه هزینه‌ای می‌پردازد.</p>
+
+  <ul>
+    <li>بدون نسبت مارجین حساب، کاربر نمی‌فهمد باز کردن پوزیشن دوم چقدر پوزیشن اول را به لیکویید نزدیک می‌کند.</li>
+    <li>بدون مارجین درگیر و مارجین نگهداری، نمی‌تواند حد ضرر را با فاصله مطمئن قبل از نقطه لیکویید بگذارد.</li>
+    <li>بدون سود و زیان خالص و قیمت سربه‌سر، هزینه واقعی معامله را نمی‌بیند.</li>
+  </ul>
+
+  <p class="pull">وقتی معامله‌گر نمی‌داند حسابش چقدر به لیکویید نزدیک است، نتیجه معامله بیش از تحلیل به شانس وابسته می‌شود. این یعنی کاهش مستقیم وین ریت کاربر، و تبدیل ترید به قمار.</p>
+
+  <p>این برداشت با شواهد نهادهای ناظر جهانی هم‌خوان است:</p>
+
+</div>
+
+<div class="wide">
+  <div class="stats">
+    <div class="stat"><div class="big">بازده منفی</div><p>سازمان بازارهای مالی اروپا (ESMA): «اهرم بالا با بازده منفی سرمایه‌گذاری همراه است» و حرکت‌های کوچک قیمت می‌تواند بخش زیادی یا تمام مارجین را از بین ببرد (<a href="https://www.esma.europa.eu/sites/default/files/library/esma50-162-215_product_intervention_analysis_cfds.pdf">ESMA</a>).</p></div>
+    <div class="stat"><div class="big">۸۷٪</div><p>کاهش لیکویید شدن حساب‌های کاربران خرد در استرالیا، پس از یکسان‌سازی قواعد بستن پوزیشن و محدودیت اهرم (<a href="https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2022-releases/22-082mr-asic-s-cfd-product-intervention-order-extended-for-five-years">ASIC</a>).</p></div>
+    <div class="stat"><div class="big">۵۰٪</div><p>آستانه یکسان بستن اجباری در اروپا، تا سرمایه‌گذار «بفهمد در صورت حرکت نامطلوب قیمت چه اتفاقی برای سرمایه‌اش می‌افتد» (<a href="https://www.esma.europa.eu/sites/default/files/library/esma71-98-125_faq_esmas_product_intervention_measures.pdf">ESMA</a>).</p></div>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <h2><small>مرجع جهانی</small>قانون‌گذاران دنیا چه می‌گویند</h2>
+
+  <p>نهادهای ناظر با روش‌های متفاوت به یک اصل مشترک رسیده‌اند: <strong>معامله‌گر باید پیش از معامله و در طول آن بداند پوزیشنش در چه نقطه‌ای و چرا بسته می‌شود.</strong></p>
+
+  <div class="regs">
+    <div class="reg"><div class="who">هنگ‌کنگ <span>SFC</span></div><p>قیمت مارک، نرخ فاندینگ و ارزش‌گذاری پوزیشن باید «لحظه‌ای و رایگان» در اختیار مشتری باشد. نحوه محاسبه مارجین، اثر انتخاب کراس و شرایط آغاز لیکویید باید افشا شود. اطلاعات لحظه‌ای احتمال ADL هم الزامی است (<a href="https://www.sfc.hk/en/News-and-announcements/Policy-statements-and-announcements/A-high-level-framework-for-virtual-asset-perpetual-contracts-offering-by-VATP">SFC</a>).</p></div>
+    <div class="reg"><div class="who">دبی <span>VARA</span></div><p>سطح مارجین اولیه و نگهداری، درصدی که در آن پوزیشن فروخته می‌شود و جزئیات کارمزدها باید در قرارداد مشخص باشد. صرافی موظف است پیش از لیکویید «هشدار زودهنگام» بدهد (<a href="https://rulebooks.vara.ae/rulebook/e-margin-trading-agreement-0">VARA</a>).</p></div>
+    <div class="reg"><div class="who">ژاپن <span>FSA</span></div><p>صرافی رمزارز باید روش محاسبه وثیقه، شرایط وثیقه اضافی و جزئیات سازوکار بستن اجباری (لاس‌کات) را برای کاربر توضیح دهد (<a href="https://www.fsa.go.jp/common/law/guide/kaisya/e016.pdf">FSA</a>).</p></div>
+    <div class="reg"><div class="who">اتحادیه اروپا <span>ESMA</span></div><p>در ۲۰۲۶ اعلام کرد فیوچرز دائمی رمزارز احتمالاً مشمول قواعد CFD است: سقف اهرم، هشدار ریسک، بستن اجباری در ۵۰٪، حمایت از موجودی منفی و <strong>ممنوعیت مشوق‌های مالی</strong> (<a href="https://www.esma.europa.eu/sites/default/files/2026-02/ESMA35-243228190-8024_-_Public_statement_on_derivatives_in_scope_of_the_CFD_product_intervention_measures.pdf">ESMA</a>). تبدیل برای اهرم حرفه‌ای بونوس ۵ دلاری داده است (<a href="https://iranbroker.net/news/tabdeals-5-leverage-trading-bonus/">ایران بروکر</a>).</p></div>
+    <div class="reg"><div class="who">بریتانیا <span>FCA</span></div><p>اگر ارزش خالص حساب کاربر خرد به زیر ۵۰٪ مارجین لازم برسد، پوزیشن باید بسته شود، و ضرر کاربر به موجودی حسابش محدود است (<a href="https://www.handbook.fca.org.uk/handbook/COBS/22/5.html">FCA</a>).</p></div>
+    <div class="reg"><div class="who">آمریکا <span>CFTC</span></div><p>پیش از افتتاح حساب فیوچرز، بیانیه ریسک استاندارد درباره احتمال درخواست مارجین اضافی و لیکویید شدن پوزیشن به مشتری داده می‌شود (<a href="https://www.ecfr.gov/current/title-17/section-1.55">CFTC</a>).</p></div>
+  </div>
+
+  <div class="box red">
+    <h3>و در قانون ایران</h3>
+    <p>ماده ۳۳ قانون تجارت الکترونیکی ارائه‌دهندگان خدمات را موظف می‌کند «اطلاعات مؤثر در تصمیم‌گیری مصرف‌کنندگان»، از جمله مشخصات فنی خدمات و کلیه هزینه‌ها، را پیش از عقد در اختیار آنان قرار دهند (<a href="https://www.edalatsara.com/rules/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AA%D8%AC%D8%A7%D8%B1%D8%AA-%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C%DA%A9%DB%8C/%D9%85%D8%A7%D8%AF%D9%87-33">قانون تجارت الکترونیکی</a>). ماده ۴۶ همان قانون شروط غیرمنصفانه به ضرر مصرف‌کننده را بی‌اثر می‌داند (<a href="https://law-ir.ir/law/cat/1656/">متن قانون</a>).</p>
+    <p style="margin:0">در معاملات اهرمی، سطح ریسک حساب و هزینه خالص معامله از روشن‌ترین مصادیق «اطلاعات مؤثر در تصمیم‌گیری» است.</p>
+  </div>
+
+  <h2><small>جمع‌بندی</small>اسم حرفه‌ای، ابزار آماتوری</h2>
+
+  <p>سرویس «اهرم حرفه‌ای» تبدیل با بالاترین سطح ریسک، یعنی اهرم تا ۱۰۰ و مارجین کراس، عرضه می‌شود. اما شاخص‌هایی که در صرافی‌های جهانی استاندارد هستند و حتی در ایران هم پیاده شده‌اند، در پنل آن نیست. نام «حرفه‌ای» این انتظار را ایجاد می‌کند که ابزار حرفه‌ای در اختیار کاربر باشد. در عمل، کاربر بدون عقربه بنزین رانندگی می‌کند.</p>
+
+  <p>این کمبود یک ایراد ظاهری نیست. بدون این اطلاعات، کاربر نمی‌تواند ریسکش را مدیریت کند. نتیجه، کاهش مستقیم شانس موفقیت کاربر و تبدیل معامله به فعالیتی است که نتیجه‌اش بیش از تحلیل، به شانس بستگی دارد.</p>
+
+  <h2><small>مطالبات</small>چه باید کرد</h2>
+
+  <h3>از صرافی تبدیل</h3>
+  <ol class="demands">
+    <li class="first"><strong>جبران خسارت کاربران آسیب‌دیده:</strong> بررسی پوزیشن‌هایی که در سرویس اهرم حرفه‌ای لیکویید شده‌اند و ارائه جبران خسارت یا «بسته جبرانی» به این کاربران، مثلاً بازگشت کارمزدهای پرداخت‌شده یا اعتبار معاملاتی، با معیارهای شفاف و اعلام عمومی.</li>
+    <li><strong>نمایش لحظه‌ای نسبت مارجین یا سطح ریسک کل حساب کراس</strong>، همان‌طور که در اهرم کلاسیک انجام می‌شود.</li>
+    <li><strong>نمایش مارجین درگیر و مارجین نگهداری</strong> برای هر پوزیشن.</li>
+    <li><strong>نمایش قیمت سربه‌سر و سود و زیان خالص</strong>، با احتساب کارمزد.</li>
+    <li><strong>هشدار پیش از لیکویید</strong> و پیش‌نمایش اثر هر سفارش جدید بر سطح ریسک حساب، پیش از تأیید.</li>
+  </ol>
+
+  <h3>از نهادهای ناظر، قانون‌گذار، انجمن‌های صنفی و حقوقی</h3>
+  <ol class="demands">
+    <li><strong>تدوین حداقل استاندارد اطلاعاتی</strong> برای پنل معاملات اهرمی در سکوهای داخلی، با الگوگیری از چارچوب‌های هنگ‌کنگ، دبی و ژاپن.</li>
+    <li><strong>الزام به نمایش سود و زیان خالص</strong> و افشای کامل کارمزدها.</li>
+    <li><strong>بررسی مشوق‌های مالی</strong> (بونوس) برای محصولات اهرمی از منظر حمایت از مصرف‌کننده.</li>
+    <li><strong>تعیین مرجع روشن رسیدگی به شکایات</strong> کاربران سکوهای رمزارز، مانند هیئت حل اختلاف در صنعت خودرو.</li>
+    <li><strong>بررسی موضوع در چارچوب ماده ۳۳ قانون تجارت الکترونیکی</strong>، و ارزیابی مسئولیت صرافی در قبال خسارت‌های ناشی از کمبود اطلاعات.</li>
+  </ol>
+
+  <h2><small>شفافیت</small>روش تهیه و حق پاسخ</h2>
+  <p><strong>افشای منافع:</strong> نویسنده خودش کاربر سرویس اهرم حرفه‌ای تبدیل است و معامله‌های بخش «عدد پنهان» متعلق به حساب خود اوست. این تجربه به‌عنوان نمونه مستند آمده و استدلال اصلی گزارش بر مقایسه با استانداردهای جهانی استوار است.</p>
+  <p>این گزارش بر اساس تصاویر پنل معاملاتی صرافی‌ها، صفحات رسمی صرافی تبدیل و اسناد منتشرشده نهادهای ناظر بین‌المللی تهیه شده است. تصویر پنل تبدیل در تاریخ ۱۴۰۵/۰۹/۰۱ ثبت شده و رابط کاربری صرافی‌ها ممکن است بعداً تغییر کند. محاسبات عددی تقریبی و بر اساس اعداد قابل مشاهده در تصاویر است.</p>
+  <div class="box support">
+    <div class="support-text">
+      <h3>تلاش برای گرفتن پاسخ از تبدیل</h3>
+      <p>پیش از انتشار، موضوع از طریق پشتیبانی آنلاین تبدیل مطرح شد. پشتیبان پاسخ داد که بخش پشتیبانی امکان تماس تلفنی ندارد، اما درخواست ثبت شده و «حتماً» با نویسنده تماس گرفته می‌شود.</p>
+      <p>این گفت‌وگو حدود ده روز پیش از انتشار، در آذر ۱۴۰۵، انجام شد. تا زمان انتشار این گزارش (۱۴۰۵/۰۹/۱۱) هیچ تماسی از سوی تبدیل گرفته نشده است.</p>
+      <p style="margin:0">این گزارش آماده درج پاسخ رسمی صرافی تبدیل است و هر پاسخی که برسد، بدون تغییر در همین بخش منتشر می‌شود.</p>
+    </div>
+    <figure class="shot phone">
+      <img src="img/tabdeal-support.jpg" alt="گفت‌وگو با پشتیبانی آنلاین تبدیل" loading="lazy">
+      <figcaption>گفت‌وگو با پشتیبانی آنلاین تبدیل: «درخواستتون ثبت کردم، حتماً خودشون خدمتتون تماس می‌گیرن».</figcaption>
+    </figure>
+  </div>
+
+  <h2><small>ارجاعات</small>منابع</h2>
+  <ol class="sources">
+    <li>تبدیل، اهرم حرفه‌ای: <a href="https://tabdeal.org/special-margin">tabdeal.org/special-margin</a></li>
+    <li>تبدیل، قوانین اهرم کلاسیک: <a href="https://tabdeal.org/margin/termsconditions">tabdeal.org/margin/termsconditions</a></li>
+    <li>صرافی داخلی نمونه، قوانین و مقررات: <a href="https://versland.io/terms/">versland.io/terms</a></li>
+    <li>بایننس، کاهش احتمال لیکویید و فرمول نسبت مارجین: <a href="https://www.binance.com/en/support/faq/detail/25edcd7fe0e544839d0847b8cbb2e400">binance.com</a></li>
+    <li>بایننس، شاخص uniMMR در Portfolio Margin: <a href="https://www.binance.com/en/support/faq/detail/4868b2f1aa6c4d08af973328462bb0bd">binance.com</a></li>
+    <li>OKX، پرسش‌های متداول لیکویید اجباری: <a href="https://www.okx.com/en-us/help/forced-liquidation-faq">okx.com</a></li>
+    <li>بایننس، پروتکل لیکویید فیوچرز: <a href="https://www.binance.com/en/support/faq/detail/360033525271">binance.com</a></li>
+    <li>SFC هنگ‌کنگ، چارچوب قراردادهای دائمی رمزارز (۲۰۲۶): <a href="https://www.sfc.hk/en/News-and-announcements/Policy-statements-and-announcements/A-high-level-framework-for-virtual-asset-perpetual-contracts-offering-by-VATP">sfc.hk</a></li>
+    <li>VARA دبی، قرارداد معامله مارجین: <a href="https://rulebooks.vara.ae/rulebook/e-margin-trading-agreement-0">rulebooks.vara.ae</a></li>
+    <li>FSA ژاپن، رهنمود نظارت بر صرافی‌های رمزارز: <a href="https://www.fsa.go.jp/common/law/guide/kaisya/e016.pdf">fsa.go.jp</a></li>
+    <li>ESMA، پرسش‌های متداول اقدامات مداخله در محصول: <a href="https://www.esma.europa.eu/sites/default/files/library/esma71-98-125_faq_esmas_product_intervention_measures.pdf">esma.europa.eu</a></li>
+    <li>ESMA، تحلیل مداخله در محصول CFD: <a href="https://www.esma.europa.eu/sites/default/files/library/esma50-162-215_product_intervention_analysis_cfds.pdf">esma.europa.eu</a></li>
+    <li>ESMA، بیانیه ۲۰۲۶ درباره فیوچرز دائمی: <a href="https://www.esma.europa.eu/sites/default/files/2026-02/ESMA35-243228190-8024_-_Public_statement_on_derivatives_in_scope_of_the_CFD_product_intervention_measures.pdf">esma.europa.eu</a></li>
+    <li>FCA بریتانیا، COBS 22.5: <a href="https://www.handbook.fca.org.uk/handbook/COBS/22/5.html">handbook.fca.org.uk</a></li>
+    <li>ASIC استرالیا، تمدید دستور مداخله در CFD: <a href="https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2022-releases/22-082mr-asic-s-cfd-product-intervention-order-extended-for-five-years">asic.gov.au</a></li>
+    <li>CFTC آمریکا، 17 CFR 1.55: <a href="https://www.ecfr.gov/current/title-17/section-1.55">ecfr.gov</a></li>
+    <li>قانون تجارت الکترونیکی، ماده ۳۳: <a href="https://www.edalatsara.com/rules/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AA%D8%AC%D8%A7%D8%B1%D8%AA-%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C%DA%A9%DB%8C/%D9%85%D8%A7%D8%AF%D9%87-33">edalatsara.com</a></li>
+    <li>قانون تجارت الکترونیکی، متن کامل: <a href="https://law-ir.ir/law/cat/1656/">law-ir.ir</a></li>
+    <li>آیین‌نامه اجرایی قانون حمایت از حقوق مصرف‌کنندگان خودرو: <a href="https://davoudabadi.ir/page/99025684">davoudabadi.ir</a></li>
+    <li>رأی دیوان عالی کشور درباره مرجع اختلاف خودرو: <a href="https://ara.jri.ac.ir/Judge/Text/35016">ara.jri.ac.ir</a></li>
+    <li>مرکز توسعه تجارت الکترونیکی، ثبت شکایت در اینماد: <a href="https://www.ecommerce.gov.ir/fa/news/609/show">ecommerce.gov.ir</a></li>
+    <li>راهنمای مسیرهای شکایت (۱۲۴، اینماد، تعزیرات): <a href="https://alaedingroup.ir/learning/how-to/complaint-online-store-instagram-scam/">alaedingroup.ir</a></li>
+    <li>ایران بروکر، بونوس اهرم حرفه‌ای تبدیل: <a href="https://iranbroker.net/news/tabdeals-5-leverage-trading-bonus/">iranbroker.net</a></li>
+  </ol>
+
+  <footer>
+    <strong>امیر حق‌شنو</strong>، پژوهشگر و فعال رسانه · آذر ۱۴۰۵<br>
+    بازنشر این گزارش با ذکر نام نویسنده آزاد است. این گزارش اطلاع‌رسانی است و مشاوره حقوقی یا مالی محسوب نمی‌شود.
+  </footer>
+
+</div>
+</article>
+
+
+</body></html>
